@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import Head from 'next/head'; // Diimpor untuk mengubah judul tab browser
 
 export default function Home() {
   const [tiktokUrl, setTiktokUrl] = useState('');
@@ -35,8 +36,17 @@ export default function Home() {
 
   return (
     <div className="min-h-screen bg-gradient-to-r from-teal-400 to-blue-500 flex flex-col items-center justify-center p-4">
+      
+      {/* Pengaturan Judul Tab Browser */}
+      <Head>
+        <title>TikTok Downloader - Download Video Tanpa Watermark</title>
+        <meta name="description" content="Aplikasi download video TikTok tanpa watermark gratis" />
+        <link rel="icon" href="/favicon.ico" />
+      </Head>
+
       <div className="w-full max-w-2xl bg-white rounded-2xl shadow-2xl p-8 text-center">
-        <h1 className="text-4xl font-extrabold text-gray-800 mb-2">SnapTik Clone</h1>
+        {/* PERBAIKAN: Mengubah nama aplikasi di tampilan utama */}
+        <h1 className="text-4xl font-extrabold text-gray-800 mb-2">TikTok Downloader</h1>
         <p className="text-gray-500 mb-6">Download Video TikTok Tanpa Watermark secara Gratis</p>
 
         {/* Kotak Input Tautan */}
